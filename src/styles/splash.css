@@ -1,0 +1,46 @@
+ 
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  width: 100%;
+}
+ 
+/* Splash container styling */
+.splash-container {
+  height: 100vh; /* Full viewport height */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: black;
+  animation: fadeIn 1.5s ease;
+}
+ 
+ 
+.splash-logo {
+  width: 120px;
+  margin-bottom: 30px;
+  animation: popIn 2s cubic-bezier(.68,-.55,.27,1.55) forwards;
+}
+ 
+.splash-title {
+  color: #fff;
+  font-size: 2.8rem;
+  letter-spacing: 2px;
+  font-weight: 800;
+  text-shadow: 0 4px 22px rgba(0,0,0,0.15);
+}
+ 
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+ 
+@keyframes popIn {
+  0% { transform: scale(0.6); }
+  70% { transform: scale(1.1); }
+  100% { transform: scale(1); }
+}
+ 
+ 

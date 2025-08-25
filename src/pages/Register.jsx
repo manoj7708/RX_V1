@@ -6,6 +6,7 @@ import RationCardStep from "./registerSteps/RationCardStep.jsx";
 import MobilePasswordStep from "./registerSteps/MobilePasswordStep.jsx";
 import AadhaarStep from "./registerSteps/AadhaarStep.jsx";
 import { saveSession } from "../data/demoData"; // ✅ Correct path
+import AadharDisplay from "./registerSteps/AadharDisplay.jsx";
 
 export default function Register() {
   const navigate = useNavigate();
@@ -62,16 +63,19 @@ export default function Register() {
     <div className="form-container">
       <h2 className="form-title">Register</h2>
       {step === 1 && <Step1Logo onNext={next} />}
+     
       {step === 2 && (
-        <RoleSelection form={form} setForm={setForm} onNext={next} onBack={back} />
-      )}
-      {step === 3 && (
         <RationCardStep form={form} setForm={setForm} onNext={next} onBack={back} />
       )}
-      {step === 4 && (
+      {step === 3 && (
         <MobilePasswordStep form={form} setForm={setForm} onNext={next} onBack={back} />
       )}
-      {step === 5 && (
+      
+      {step === 4 && (
+  <AadharDisplay onComplete={next} />
+)}
+
+      {step ===5 && (
         <AadhaarStep form={form} setForm={setForm} onBack={back} onComplete={completeRegistration} />
       )}
     </div>

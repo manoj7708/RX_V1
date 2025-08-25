@@ -1,0 +1,42 @@
+.aadhar-container {
+  background-color: #000;
+  color: #fff;
+  height: 12cm;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.aadhar-box {
+  text-align: center;
+  padding: 40px;
+  border-radius: 12px;
+  background: linear-gradient(145deg, #111, #222);
+  box-shadow: 0 0 20px rgba(255, 255, 255, 0.1);
+}
+
+.loader {
+  border: 6px solid #333;
+  border-top: 6px solid #00ffcc;
+  border-radius: 50%;
+  width: 60px;
+  height: 60px;
+  animation: spin 1s linear infinite;
+  margin: 0 auto 20px;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+h2 {
+  margin-bottom: 10px;
+  font-size: 1.5rem;
+}
+
+p {
+  font-size: 1rem;
+  color: #ccc;
+}
